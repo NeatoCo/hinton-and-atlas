@@ -1,0 +1,5 @@
+dist/
+private/
+private-*/
+.env*
+!.env.example
