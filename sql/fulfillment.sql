@@ -41,8 +41,11 @@ create table if not exists public.ha_store_orders (
  a4_sha256 text not null check (a4_sha256 ~ '^[a-f0-9]{64}$'),
  approval_evidence_ref text not null,
  paid_at timestamptz not null default now(),
- expires_at timestamptz not null default (now() + interval '72 hours'),
- downloads integer not null default 0 check (downloads between 0 and 5)
+ -- Purchased access does not expire; refunded/revoked orders lose access.
+ downloads bigint not null default 0 check (downloads >= 0),
+ -- Abuse control is an hourly rate window, not a lifetime download allowance.
+ rate_window_started timestamptz not null default now(),
+ rate_window_downloads integer not null default 0 check (rate_window_downloads between 0 and 30)
 );
 create index if not exists ha_store_orders_customer_idx
  on public.ha_store_orders(buyer_id,sku,paid_at desc);
