@@ -1,0 +1,301 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hinton & Atlas Catalog v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "categories",
+    "books"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "slug"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "parent_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "active",
+              "planned",
+              "archived"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "books": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "slug",
+          "category_ids",
+          "production_status",
+          "illustrations",
+          "editions"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "series_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "volume_number": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "category_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "production_status": {
+            "enum": [
+              "concept",
+              "content_pending",
+              "artwork_pending",
+              "layout_pending",
+              "quality_review",
+              "approved",
+              "published"
+            ]
+          },
+          "location": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "city": {
+                "type": "string"
+              },
+              "region": {
+                "type": "string"
+              },
+              "country": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "city",
+              "region",
+              "country"
+            ],
+            "additionalProperties": false
+          },
+          "source_database_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cover_asset_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "editorial_approved_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "art_approved_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "rights_verified_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "ai_disclosure_status": {
+            "enum": [
+              "unreviewed",
+              "none",
+              "ai_generated",
+              "ai_assisted"
+            ]
+          },
+          "illustrations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "sequence",
+                "title",
+                "asset_ref",
+                "art_approved",
+                "rights_verified"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "sequence": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "title": {
+                  "type": "string"
+                },
+                "asset_ref": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "editorial_text": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "source_refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "art_approved": {
+                  "type": "boolean"
+                },
+                "rights_verified": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "editions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "format",
+                "status",
+                "list_price_usd",
+                "master_file_ref"
+              ],
+              "properties": {
+                "format": {
+                  "enum": [
+                    "digital_letter",
+                    "digital_a4",
+                    "paperback",
+                    "hardcover"
+                  ]
+                },
+                "status": {
+                  "enum": [
+                    "planned",
+                    "layout",
+                    "proofing",
+                    "approved",
+                    "submitted",
+                    "published"
+                  ]
+                },
+                "list_price_usd": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "master_file_ref": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "isbn": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "page_count": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1
+                },
+                "distribution_channel": {
+                  "enum": [
+                    "direct",
+                    "amazon_kdp"
+                  ]
+                },
+                "marker_safe_backing": {
+                  "type": "boolean"
+                },
+                "print_dpi": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 72
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    }
+  }
+}
