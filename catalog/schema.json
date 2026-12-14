@@ -293,6 +293,34 @@
               },
               "additionalProperties": false
             }
+          },
+          "series_name": {
+            "type": "string"
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "cover_headline": {
+            "type": "string"
+          },
+          "cover_subhead": {
+            "type": "string"
+          },
+          "upload_week": {
+            "type": "string"
+          },
+          "source_production_status": {
+            "type": "string"
+          },
+          "audience": {
+            "enum": [
+              "Adult",
+              "Junior"
+            ]
+          },
+          "places_target": {
+            "type": "integer",
+            "minimum": 1
           }
         }
       }
