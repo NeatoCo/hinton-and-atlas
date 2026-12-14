@@ -55,8 +55,11 @@ def supabase_root():
     return root
 
 def service_headers():
-    key = env('HA_SUPABASE_SERVICE_KEY')
-    return {'apikey': key, 'Authorization': 'Bearer ' + key, 'Accept': 'application/json'}
+    key = os.environ.get('HA_SUPABASE_SECRET_KEY') or os.environ.get('HA_SUPABASE_SERVICE_KEY')
+    if not key: raise APIError(503, 'This service is not configured')
+    headers = {'apikey':key, 'Accept':'application/json'}
+    if not key.startswith('sb_secret_'): headers['Authorization'] = 'Bearer ' + key
+    return headers
 
 def verified_user(auth_header):
     match = re.fullmatch(r'Bearer ([a-zA-Z0-9_.-]{30,8192})', auth_header or '')
