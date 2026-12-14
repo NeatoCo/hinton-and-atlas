@@ -18,7 +18,7 @@ The API routes and database schema are implemented in code but **not provisioned
    - HA_SITE_ORIGIN=https://hintonandatlas.com
    - HA_SUPABASE_URL (dedicated project URL)
    - HA_SUPABASE_PUBLIC_KEY (publishable, used only by Auth user verification)
-   - HA_SUPABASE_SERVICE_KEY (server secret; never browser-exposed or logged)
+   - HA_SUPABASE_SECRET_KEY (modern sb_secret_ server key; never browser-exposed or logged). Legacy HA_SUPABASE_SERVICE_KEY is supported only as a compatibility fallback.
    - HA_STRIPE_SECRET_KEY=sk_test_... initially
    - HA_STRIPE_WEBHOOK_SECRET=whsec_... for this endpoint
    - HA_ENABLE_CHECKOUT=0 (default, **do not activate**)
