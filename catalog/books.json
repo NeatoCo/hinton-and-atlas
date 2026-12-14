@@ -1,0 +1,332 @@
+{
+  "schema_version": "1.0.0",
+  "categories": [
+    {
+      "id": "places",
+      "name": "Cities & Places",
+      "slug": "cities-places",
+      "parent_id": null,
+      "status": "active"
+    },
+    {
+      "id": "nature",
+      "name": "Nature & Wildlife",
+      "slug": "nature-wildlife",
+      "parent_id": null,
+      "status": "planned"
+    },
+    {
+      "id": "design",
+      "name": "Art & Design",
+      "slug": "art-design",
+      "parent_id": null,
+      "status": "planned"
+    },
+    {
+      "id": "life",
+      "name": "Everyday Life",
+      "slug": "everyday-life",
+      "parent_id": null,
+      "status": "planned"
+    },
+    {
+      "id": "seasonal",
+      "name": "Holidays & Seasons",
+      "slug": "holidays-seasons",
+      "parent_id": null,
+      "status": "planned"
+    },
+    {
+      "id": "history",
+      "name": "History & Culture",
+      "slug": "history-culture",
+      "parent_id": null,
+      "status": "planned"
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "slug": "education",
+      "parent_id": null,
+      "status": "planned"
+    }
+  ],
+  "books": [
+    {
+      "id": "st-petersburg-fl",
+      "title": "St. Petersburg, Florida",
+      "slug": "st-petersburg-fl",
+      "series_id": "city-collection",
+      "volume_number": 1,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "content_pending",
+      "location": {
+        "city": "St. Petersburg",
+        "region": "Florida",
+        "country": "United States"
+      },
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 14.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": null,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "buffalo-ny",
+      "title": "Buffalo, New York",
+      "slug": "buffalo-ny",
+      "series_id": "city-collection",
+      "volume_number": 2,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "content_pending",
+      "location": {
+        "city": "Buffalo",
+        "region": "New York",
+        "country": "United States"
+      },
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 14.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": null,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "tampa-fl",
+      "title": "Tampa, Florida",
+      "slug": "tampa-fl",
+      "series_id": "city-collection",
+      "volume_number": 3,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "content_pending",
+      "location": {
+        "city": "Tampa",
+        "region": "Florida",
+        "country": "United States"
+      },
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 14.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": null,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "sarasota-fl",
+      "title": "Sarasota, Florida",
+      "slug": "sarasota-fl",
+      "series_id": "city-collection",
+      "volume_number": 4,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "content_pending",
+      "location": {
+        "city": "Sarasota",
+        "region": "Florida",
+        "country": "United States"
+      },
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 14.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": null,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    }
+  ]
+}
