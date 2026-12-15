@@ -16,12 +16,12 @@
 7. Validate exported files visually; inspect multiple spreads, including the first, middle and last artwork. Verify text and bleed on both sizes.
 8. Only after proofing and approval set edition status to `approved`. Do not submit to KDP or open live checkout without authorization and end-to-end verification.
 
-## Private digital fulfillment architecture (not implemented yet)
+## Private digital fulfillment architecture (code implemented; infrastructure inactive)
 - Public catalog exposes only thumbnails, preview pages, price and availability; NEVER serve unlicensed, full-resolution masters.
 - Stripe webhook verification is mandatory, and orders must be idempotent. Store orders/license IDs in a private server-side database. Don't trust client-provided payment success.
 - Upon paid order, generate **a new personalized PDF for that license** using only the approved master; add a small bottom-margin line on every page: `HINTON & ATLAS © 2026 · PERSONAL USE ONLY · LICENSE HA-XXXXXXXX`.
 - Do not include purchaser names in visible watermarks. Store license-to-order mapping privately. PDF metadata can provide secondary tracing, not primary security.
-- Store personalized PDFs in private object storage, return short-lived signed links (72-hour customer access window; ideally much shorter individual storage URL TTL), and enforce five downloads server-side with optional support reset.
+- Keep only independently approved unwatermarked masters in private storage; at download time generate a personalized PDF for the signed-in buyer. Issue **5-minute HMAC-signed download links** tied to the buyer and order. Purchase access remains permanent while the order is paid, with **no total download cap**. Enforce an anti-abuse limit of 30 redemptions per order per hour, automatically resetting, not a lifetime cap.
 - Verify filename/path authorization against the logged-in purchaser; never trust a client-supplied storage key.
 - Allow printing and don't promise that PDFs are copy-proof; licensed PDFs can still be redistributed or scanned.
 - Protect payment/PII records under least-privilege service credentials, not browser-exposed keys.
@@ -33,9 +33,9 @@
 - Category or location does not determine completion or marketability.
 
 ## Current priority
-1. St. Petersburg, FL
-2. Buffalo, NY
-3. Tampa, FL
-4. Sarasota, FL
+1. St. Petersburg, FL — separate Adult and Junior
+2. Buffalo, NY — separate Adult and Junior
+3. Miami, FL — separate Adult and Junior; reconcile duplicated rows
+4. Continue Denver, Seattle, Chicago, New Orleans, Nashville, Boston, San Diego in canonical sheet order
 
-**As of this seed catalog, all four lack verified artwork/database content and are not ready to sell.** Subsequent runs must reconcile this status against actual approved source material instead of assuming it remains unavailable.
+**The canonical source is the linked Google Sheet, not this document.** No approved final artwork/PDF masters have been verified for release. Use `docs/CITY-DATABASE-SOURCE.md` and the latest import QA before creating books, and do not enable checkout or KDP submission without verified approvals.

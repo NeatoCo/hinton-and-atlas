@@ -53,20 +53,28 @@
   ],
   "books": [
     {
-      "id": "st-petersburg-fl",
-      "title": "St. Petersburg, Florida",
-      "slug": "st-petersburg-fl",
+      "id": "HA-V01-ADL",
+      "title": "St. Petersburg, Florida: 50 Iconic Landmarks, Waterfronts & Local Gems",
+      "slug": "ha-v01-adl",
       "series_id": "city-collection",
       "volume_number": 1,
       "category_ids": [
         "places"
       ],
-      "production_status": "content_pending",
+      "production_status": "artwork_pending",
       "location": {
         "city": "St. Petersburg",
-        "region": "Florida",
+        "region": "FL",
         "country": "United States"
       },
+      "audience": "Adult",
+      "series_name": "Hinton & Atlas: 50 Places",
+      "subtitle": "An Architectural & Travel Coloring Book for Adults",
+      "cover_headline": "St. Petersburg, Florida",
+      "cover_subhead": "50 Iconic Landmarks, Waterfronts & Local Gems",
+      "upload_week": "Week 1",
+      "source_production_status": "Places Sourced",
+      "places_target": 50,
       "source_database_ref": null,
       "cover_asset_ref": null,
       "editorial_approved_at": null,
@@ -100,7 +108,7 @@
         {
           "format": "paperback",
           "status": "planned",
-          "list_price_usd": 14.99,
+          "list_price_usd": 9.99,
           "master_file_ref": null,
           "isbn": null,
           "page_count": null,
@@ -111,7 +119,7 @@
         {
           "format": "hardcover",
           "status": "planned",
-          "list_price_usd": null,
+          "list_price_usd": 17.99,
           "master_file_ref": null,
           "isbn": null,
           "page_count": null,
@@ -122,20 +130,105 @@
       ]
     },
     {
-      "id": "buffalo-ny",
-      "title": "Buffalo, New York",
-      "slug": "buffalo-ny",
+      "id": "HA-V01-JNR",
+      "title": "St. Petersburg for Kids!",
+      "slug": "ha-v01-jnr",
+      "series_id": "city-junior",
+      "volume_number": 1,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "artwork_pending",
+      "location": {
+        "city": "St. Petersburg",
+        "region": "FL",
+        "country": "United States"
+      },
+      "audience": "Junior",
+      "series_name": "Hinton & Atlas Junior",
+      "subtitle": "A Bold & Easy Coloring Book of Boats, Sharks, Pelicans, Beaches & Local Icons for Ages 4–10",
+      "cover_headline": "St. Petersburg for Kids!",
+      "cover_subhead": "A Bold & Easy Coloring Book for Ages 4–10",
+      "upload_week": "Week 1",
+      "source_production_status": "Places Sourced",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 16.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V02-ADL",
+      "title": "Buffalo, New York: 50 Iconic Landmarks, Architecture & Historic Gems",
+      "slug": "ha-v02-adl",
       "series_id": "city-collection",
       "volume_number": 2,
       "category_ids": [
         "places"
       ],
-      "production_status": "content_pending",
+      "production_status": "artwork_pending",
       "location": {
         "city": "Buffalo",
-        "region": "New York",
+        "region": "NY",
         "country": "United States"
       },
+      "audience": "Adult",
+      "series_name": "Hinton & Atlas: 50 Places",
+      "subtitle": "An Architectural & Travel Coloring Book for Adults",
+      "cover_headline": "Buffalo, New York",
+      "cover_subhead": "50 Iconic Landmarks, Architecture & Historic Gems",
+      "upload_week": "Week 2",
+      "source_production_status": "Places Sourced",
+      "places_target": 50,
       "source_database_ref": null,
       "cover_asset_ref": null,
       "editorial_approved_at": null,
@@ -169,7 +262,7 @@
         {
           "format": "paperback",
           "status": "planned",
-          "list_price_usd": 14.99,
+          "list_price_usd": 9.99,
           "master_file_ref": null,
           "isbn": null,
           "page_count": null,
@@ -180,7 +273,7 @@
         {
           "format": "hardcover",
           "status": "planned",
-          "list_price_usd": null,
+          "list_price_usd": 17.99,
           "master_file_ref": null,
           "isbn": null,
           "page_count": null,
@@ -191,9 +284,86 @@
       ]
     },
     {
-      "id": "tampa-fl",
-      "title": "Tampa, Florida",
-      "slug": "tampa-fl",
+      "id": "HA-V02-JNR",
+      "title": "Buffalo for Kids!",
+      "slug": "ha-v02-jnr",
+      "series_id": "city-junior",
+      "volume_number": 2,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "artwork_pending",
+      "location": {
+        "city": "Buffalo",
+        "region": "NY",
+        "country": "United States"
+      },
+      "audience": "Junior",
+      "series_name": "Hinton & Atlas Junior",
+      "subtitle": "A Bold & Easy Coloring Book of Boats, Bison, Snowy Sights & Local Icons for Ages 4–10",
+      "cover_headline": "Buffalo for Kids!",
+      "cover_subhead": "A Bold & Easy Coloring Book for Ages 4–10",
+      "upload_week": "Week 2",
+      "source_production_status": "Places Sourced",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 16.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V03-ADL",
+      "title": "Miami, Florida: 50 Iconic Landmarks, Art Deco & Coastal Gems",
+      "slug": "ha-v03-adl",
       "series_id": "city-collection",
       "volume_number": 3,
       "category_ids": [
@@ -201,10 +371,18 @@
       ],
       "production_status": "content_pending",
       "location": {
-        "city": "Tampa",
-        "region": "Florida",
+        "city": "Miami",
+        "region": "FL",
         "country": "United States"
       },
+      "audience": "Adult",
+      "series_name": "Hinton & Atlas: 50 Places",
+      "subtitle": "An Architectural & Travel Coloring Book for Adults",
+      "cover_headline": "Miami, Florida",
+      "cover_subhead": "50 Iconic Landmarks, Art Deco & Coastal Gems",
+      "upload_week": "Week 3",
+      "source_production_status": "Places Sourced",
+      "places_target": 50,
       "source_database_ref": null,
       "cover_asset_ref": null,
       "editorial_approved_at": null,
@@ -238,7 +416,7 @@
         {
           "format": "paperback",
           "status": "planned",
-          "list_price_usd": 14.99,
+          "list_price_usd": 9.99,
           "master_file_ref": null,
           "isbn": null,
           "page_count": null,
@@ -249,7 +427,7 @@
         {
           "format": "hardcover",
           "status": "planned",
-          "list_price_usd": null,
+          "list_price_usd": 17.99,
           "master_file_ref": null,
           "isbn": null,
           "page_count": null,
@@ -260,20 +438,28 @@
       ]
     },
     {
-      "id": "sarasota-fl",
-      "title": "Sarasota, Florida",
-      "slug": "sarasota-fl",
-      "series_id": "city-collection",
-      "volume_number": 4,
+      "id": "HA-V03-JNR",
+      "title": "Miami for Kids!",
+      "slug": "ha-v03-jnr",
+      "series_id": "city-junior",
+      "volume_number": 3,
       "category_ids": [
         "places"
       ],
-      "production_status": "content_pending",
+      "production_status": "artwork_pending",
       "location": {
-        "city": "Sarasota",
-        "region": "Florida",
+        "city": "Miami",
+        "region": "FL",
         "country": "United States"
       },
+      "audience": "Junior",
+      "series_name": "Hinton & Atlas Junior",
+      "subtitle": "A Bold & Easy Coloring Book of Boats, Sharks, Flamingos, Beaches & Local Icons for Ages 4–10",
+      "cover_headline": "Miami for Kids!",
+      "cover_subhead": "A Bold & Easy Coloring Book for Ages 4–10",
+      "upload_week": "Week 3",
+      "source_production_status": "Places Sourced",
+      "places_target": 50,
       "source_database_ref": null,
       "cover_asset_ref": null,
       "editorial_approved_at": null,
@@ -307,7 +493,7 @@
         {
           "format": "paperback",
           "status": "planned",
-          "list_price_usd": 14.99,
+          "list_price_usd": 9.99,
           "master_file_ref": null,
           "isbn": null,
           "page_count": null,
@@ -318,7 +504,1085 @@
         {
           "format": "hardcover",
           "status": "planned",
-          "list_price_usd": null,
+          "list_price_usd": 16.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V04-ADL",
+      "title": "Denver, Colorado: 50 Iconic Landmarks, Civic Architecture & Mountain Views",
+      "slug": "ha-v04-adl",
+      "series_id": "city-collection",
+      "volume_number": 4,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "content_pending",
+      "location": {
+        "city": "Denver",
+        "region": "CO",
+        "country": "United States"
+      },
+      "audience": "Adult",
+      "series_name": "Hinton & Atlas: 50 Places",
+      "subtitle": "An Architectural & Travel Coloring Book for Adults",
+      "cover_headline": "Denver, Colorado",
+      "cover_subhead": "50 Iconic Landmarks, Civic Architecture & Mountain Views",
+      "upload_week": "Week 4",
+      "source_production_status": "Places Sourced",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 17.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V04-JNR",
+      "title": "Denver for Kids!",
+      "slug": "ha-v04-jnr",
+      "series_id": "city-junior",
+      "volume_number": 4,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "artwork_pending",
+      "location": {
+        "city": "Denver",
+        "region": "CO",
+        "country": "United States"
+      },
+      "audience": "Junior",
+      "series_name": "Hinton & Atlas Junior",
+      "subtitle": "A Bold & Easy Coloring Book of Trains, Mountain Wildlife, Parks & Local Icons for Ages 4–10",
+      "cover_headline": "Denver for Kids!",
+      "cover_subhead": "A Bold & Easy Coloring Book for Ages 4–10",
+      "upload_week": "Week 4",
+      "source_production_status": "Places Sourced",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 16.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V05-ADL",
+      "title": "Seattle, Washington: 50 Iconic Landmarks, Waterfronts & Maritime Gems",
+      "slug": "ha-v05-adl",
+      "series_id": "city-collection",
+      "volume_number": 5,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "content_pending",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States"
+      },
+      "audience": "Adult",
+      "series_name": "Hinton & Atlas: 50 Places",
+      "subtitle": "An Architectural & Travel Coloring Book for Adults",
+      "cover_headline": "Seattle, Washington",
+      "cover_subhead": "50 Iconic Landmarks, Waterfronts & Maritime Gems",
+      "upload_week": "Week 5",
+      "source_production_status": "Scheduled",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 17.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V05-JNR",
+      "title": "Seattle for Kids!",
+      "slug": "ha-v05-jnr",
+      "series_id": "city-junior",
+      "volume_number": 5,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "content_pending",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States"
+      },
+      "audience": "Junior",
+      "series_name": "Hinton & Atlas Junior",
+      "subtitle": "A Bold & Easy Coloring Book of Ferries, Whales, Bridges & Local Icons for Ages 4–10",
+      "cover_headline": "Seattle for Kids!",
+      "cover_subhead": "A Bold & Easy Coloring Book for Ages 4–10",
+      "upload_week": "Week 5",
+      "source_production_status": "Scheduled",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 16.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V06-ADL",
+      "title": "Chicago, Illinois: 50 Iconic Landmarks, Skyscrapers & Lakefront Gems",
+      "slug": "ha-v06-adl",
+      "series_id": "city-collection",
+      "volume_number": 6,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "artwork_pending",
+      "location": {
+        "city": "Chicago",
+        "region": "IL",
+        "country": "United States"
+      },
+      "audience": "Adult",
+      "series_name": "Hinton & Atlas: 50 Places",
+      "subtitle": "An Architectural & Travel Coloring Book for Adults",
+      "cover_headline": "Chicago, Illinois",
+      "cover_subhead": "50 Iconic Landmarks, Skyscrapers & Lakefront Gems",
+      "upload_week": "Week 6",
+      "source_production_status": "Scheduled",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 17.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V06-JNR",
+      "title": "Chicago for Kids!",
+      "slug": "ha-v06-jnr",
+      "series_id": "city-junior",
+      "volume_number": 6,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "content_pending",
+      "location": {
+        "city": "Chicago",
+        "region": "IL",
+        "country": "United States"
+      },
+      "audience": "Junior",
+      "series_name": "Hinton & Atlas Junior",
+      "subtitle": "A Bold & Easy Coloring Book of Fireboats, Trains, Sailboats & Local Icons for Ages 4–10",
+      "cover_headline": "Chicago for Kids!",
+      "cover_subhead": "A Bold & Easy Coloring Book for Ages 4–10",
+      "upload_week": "Week 6",
+      "source_production_status": "Scheduled",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 16.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V07-ADL",
+      "title": "New Orleans, Louisiana: 50 Iconic Landmarks, Historic Districts & Riverfront Gems",
+      "slug": "ha-v07-adl",
+      "series_id": "city-collection",
+      "volume_number": 7,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "artwork_pending",
+      "location": {
+        "city": "New Orleans",
+        "region": "LA",
+        "country": "United States"
+      },
+      "audience": "Adult",
+      "series_name": "Hinton & Atlas: 50 Places",
+      "subtitle": "An Architectural & Travel Coloring Book for Adults",
+      "cover_headline": "New Orleans, Louisiana",
+      "cover_subhead": "50 Iconic Landmarks, Historic Districts & Riverfront Gems",
+      "upload_week": "Week 7",
+      "source_production_status": "Scheduled",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 17.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V07-JNR",
+      "title": "New Orleans for Kids!",
+      "slug": "ha-v07-jnr",
+      "series_id": "city-junior",
+      "volume_number": 7,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "content_pending",
+      "location": {
+        "city": "New Orleans",
+        "region": "LA",
+        "country": "United States"
+      },
+      "audience": "Junior",
+      "series_name": "Hinton & Atlas Junior",
+      "subtitle": "A Bold & Easy Coloring Book of Streetcars, Steamboats, Alligators & Local Icons for Ages 4–10",
+      "cover_headline": "New Orleans for Kids!",
+      "cover_subhead": "A Bold & Easy Coloring Book for Ages 4–10",
+      "upload_week": "Week 7",
+      "source_production_status": "Scheduled",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 16.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V08-ADL",
+      "title": "Nashville, Tennessee: 50 Iconic Landmarks, Music Halls & Riverfront Gems",
+      "slug": "ha-v08-adl",
+      "series_id": "city-collection",
+      "volume_number": 8,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "artwork_pending",
+      "location": {
+        "city": "Nashville",
+        "region": "TN",
+        "country": "United States"
+      },
+      "audience": "Adult",
+      "series_name": "Hinton & Atlas: 50 Places",
+      "subtitle": "An Architectural & Travel Coloring Book for Adults",
+      "cover_headline": "Nashville, Tennessee",
+      "cover_subhead": "50 Iconic Landmarks, Music Halls & Riverfront Gems",
+      "upload_week": "Week 8",
+      "source_production_status": "Scheduled",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 17.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V08-JNR",
+      "title": "Nashville for Kids!",
+      "slug": "ha-v08-jnr",
+      "series_id": "city-junior",
+      "volume_number": 8,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "content_pending",
+      "location": {
+        "city": "Nashville",
+        "region": "TN",
+        "country": "United States"
+      },
+      "audience": "Junior",
+      "series_name": "Hinton & Atlas Junior",
+      "subtitle": "A Bold & Easy Coloring Book of Guitars, Riverboats, Tour Buses & Local Icons for Ages 4–10",
+      "cover_headline": "Nashville for Kids!",
+      "cover_subhead": "A Bold & Easy Coloring Book for Ages 4–10",
+      "upload_week": "Week 8",
+      "source_production_status": "Scheduled",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 16.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V09-ADL",
+      "title": "Boston, Massachusetts: 50 Iconic Landmarks, Harbor Views & Historic Gems",
+      "slug": "ha-v09-adl",
+      "series_id": "city-collection",
+      "volume_number": 9,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "artwork_pending",
+      "location": {
+        "city": "Boston",
+        "region": "MA",
+        "country": "United States"
+      },
+      "audience": "Adult",
+      "series_name": "Hinton & Atlas: 50 Places",
+      "subtitle": "An Architectural & Travel Coloring Book for Adults",
+      "cover_headline": "Boston, Massachusetts",
+      "cover_subhead": "50 Iconic Landmarks, Harbor Views & Historic Gems",
+      "upload_week": "Week 9",
+      "source_production_status": "Scheduled",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 17.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V09-JNR",
+      "title": "Boston for Kids!",
+      "slug": "ha-v09-jnr",
+      "series_id": "city-junior",
+      "volume_number": 9,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "content_pending",
+      "location": {
+        "city": "Boston",
+        "region": "MA",
+        "country": "United States"
+      },
+      "audience": "Junior",
+      "series_name": "Hinton & Atlas Junior",
+      "subtitle": "A Bold & Easy Coloring Book of Duck Boats, Whales, Tall Ships & Local Icons for Ages 4–10",
+      "cover_headline": "Boston for Kids!",
+      "cover_subhead": "A Bold & Easy Coloring Book for Ages 4–10",
+      "upload_week": "Week 9",
+      "source_production_status": "Scheduled",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 16.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V10-ADL",
+      "title": "San Diego, California: 50 Iconic Landmarks, Harbors & Coastal Gems",
+      "slug": "ha-v10-adl",
+      "series_id": "city-collection",
+      "volume_number": 10,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "artwork_pending",
+      "location": {
+        "city": "San Diego",
+        "region": "CA",
+        "country": "United States"
+      },
+      "audience": "Adult",
+      "series_name": "Hinton & Atlas: 50 Places",
+      "subtitle": "An Architectural & Travel Coloring Book for Adults",
+      "cover_headline": "San Diego, California",
+      "cover_subhead": "50 Iconic Landmarks, Harbors & Coastal Gems",
+      "upload_week": "Week 10",
+      "source_production_status": "Scheduled",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 17.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        }
+      ]
+    },
+    {
+      "id": "HA-V10-JNR",
+      "title": "San Diego for Kids!",
+      "slug": "ha-v10-jnr",
+      "series_id": "city-junior",
+      "volume_number": 10,
+      "category_ids": [
+        "places"
+      ],
+      "production_status": "content_pending",
+      "location": {
+        "city": "San Diego",
+        "region": "CA",
+        "country": "United States"
+      },
+      "audience": "Junior",
+      "series_name": "Hinton & Atlas Junior",
+      "subtitle": "A Bold & Easy Coloring Book of Sea Lions, Surfers, Ships & Local Icons for Ages 4–10",
+      "cover_headline": "San Diego for Kids!",
+      "cover_subhead": "A Bold & Easy Coloring Book for Ages 4–10",
+      "upload_week": "Week 10",
+      "source_production_status": "Scheduled",
+      "places_target": 50,
+      "source_database_ref": null,
+      "cover_asset_ref": null,
+      "editorial_approved_at": null,
+      "art_approved_at": null,
+      "rights_verified_at": null,
+      "ai_disclosure_status": "unreviewed",
+      "illustrations": [],
+      "editions": [
+        {
+          "format": "digital_letter",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "digital_a4",
+          "status": "planned",
+          "list_price_usd": 7.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "direct",
+          "marker_safe_backing": false,
+          "print_dpi": 300
+        },
+        {
+          "format": "paperback",
+          "status": "planned",
+          "list_price_usd": 9.99,
+          "master_file_ref": null,
+          "isbn": null,
+          "page_count": null,
+          "distribution_channel": "amazon_kdp",
+          "marker_safe_backing": true,
+          "print_dpi": 300
+        },
+        {
+          "format": "hardcover",
+          "status": "planned",
+          "list_price_usd": 16.99,
           "master_file_ref": null,
           "isbn": null,
           "page_count": null,
